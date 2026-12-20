@@ -1,0 +1,22 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+*.iml
+.idea/
+local.properties
+
+# Signing material — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Large prebuilt sing-box AAR (published as a release asset instead of a repo blob)
+app/libs/*.aar
+
+# Local logs / temp files
+*.log
+.DS_Store
+Thumbs.db
